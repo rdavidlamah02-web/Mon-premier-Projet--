@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact - Office Multimédia</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/5a2e0dfdfa.js" crossorigin="anonymous"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="logo" aria-label="Logo Office Multimédia">
+    <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="32" cy="32" r="30" stroke="#6a0dad" stroke-width="4" fill="none"/>
+      <text x="32" y="38" text-anchor="middle" font-size="24" font-family="Segoe UI" fill="#6a0dad" font-weight="bold">OM</text>
+    </svg>
+    Office Multimédia
+  </div>
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="services.html">Services</a>
+    <a href="about.html">À propos</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <h1>Contactez-nous</h1>
+  <p><b>Téléphone :</b> 611 55 69 77</p>
+  <p><b>Email :</b> contact@officemultimedia.com</p>
+  <form onsubmit="envoyerMessage(event)">
+    <label for="nom">Nom</label>
+    <input type="text" id="nom" name="nom" required>
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required>
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="5" required></textarea>
+    <button type="submit" class="btn">Envoyer</button>
+  </form>
+</main>
+<footer>
+  &copy; 2025 Office Multimédia – Tous droits réservés
+</footer>
+
+</body>
+</html>
